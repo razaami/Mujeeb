@@ -1,0 +1,1325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Muhammad Mujeeb Ur Rehman - Professional Electrical & Technical Services Expert. Solar Installation, CCTV, AC, Wiring and more.">
+<title>Muhammad Mujeeb Ur Rehman | Electrical & Technical Expert</title>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #0a84ff;
+    --primary-dark: #0060c7;
+    --accent: #ffd60a;
+    --accent-dark: #e6be00;
+    --dark: #050a14;
+    --dark2: #0d1526;
+    --dark3: #101c30;
+    --surface: #132035;
+    --surface2: #1a2d45;
+    --text: #e8edf5;
+    --text-muted: #8a9ab5;
+    --text-dim: #5a6a80;
+    --border: rgba(10,132,255,0.2);
+    --glow: 0 0 30px rgba(10,132,255,0.25);
+    --transition: all 0.3s cubic-bezier(0.4,0,0.2,1);
+  }
+  .light-mode {
+    --dark: #f0f4fc;
+    --dark2: #e2eaf8;
+    --dark3: #d5e0f5;
+    --surface: #ffffff;
+    --surface2: #f0f4fc;
+    --text: #0a1628;
+    --text-muted: #3a5070;
+    --text-dim: #6a80a0;
+    --border: rgba(10,132,255,0.25);
+    --glow: 0 4px 20px rgba(10,132,255,0.15);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--dark);
+    color: var(--text);
+    overflow-x: hidden;
+    transition: background 0.4s, color 0.4s;
+  }
+
+  /* ===== NAVBAR ===== */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+    background: rgba(5,10,20,0.85);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+    padding: 0 2rem;
+    transition: var(--transition);
+  }
+  .light-mode nav { background: rgba(240,244,252,0.9); }
+  .nav-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  .nav-logo-icon { width: 36px; height: 36px; background: var(--primary); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-family: 'Bebas Neue', sans-serif; color: white; font-size: 20px; }
+  .nav-logo-text { font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 1.1rem; color: var(--text); letter-spacing: 0.5px; }
+  .nav-links { display: flex; gap: 2rem; list-style: none; }
+  .nav-links a { color: var(--text-muted); text-decoration: none; font-size: 0.875rem; font-weight: 500; letter-spacing: 0.3px; transition: var(--transition); }
+  .nav-links a:hover { color: var(--primary); }
+  .nav-right { display: flex; align-items: center; gap: 1rem; }
+  .theme-toggle { background: var(--surface); border: 1px solid var(--border); border-radius: 50px; padding: 6px 14px; cursor: pointer; color: var(--text); font-size: 0.8rem; font-weight: 500; display: flex; align-items: center; gap: 6px; transition: var(--transition); }
+  .theme-toggle:hover { background: var(--primary); border-color: var(--primary); color: white; }
+  .nav-cta { background: var(--primary); color: white; border: none; border-radius: 6px; padding: 8px 18px; cursor: pointer; font-size: 0.85rem; font-weight: 600; transition: var(--transition); text-decoration: none; }
+  .nav-cta:hover { background: var(--primary-dark); transform: translateY(-1px); }
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
+  .hamburger span { display: block; width: 24px; height: 2px; background: var(--text); border-radius: 2px; transition: var(--transition); }
+  .mobile-menu { display: none; position: fixed; top: 68px; left: 0; right: 0; background: var(--dark2); border-bottom: 1px solid var(--border); z-index: 999; padding: 1.5rem 2rem; flex-direction: column; gap: 1rem; }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a { color: var(--text-muted); text-decoration: none; font-size: 1rem; font-weight: 500; padding: 8px 0; border-bottom: 1px solid var(--border); }
+
+  /* ===== HERO ===== */
+  .hero {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    padding-top: 68px;
+  }
+  .hero-bg {
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse 80% 60% at 70% 40%, rgba(10,132,255,0.12) 0%, transparent 70%),
+                radial-gradient(ellipse 60% 50% at 20% 80%, rgba(255,214,10,0.06) 0%, transparent 60%),
+                var(--dark);
+  }
+  .hero-grid {
+    position: absolute; inset: 0;
+    background-image: linear-gradient(rgba(10,132,255,0.05) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(10,132,255,0.05) 1px, transparent 1px);
+    background-size: 60px 60px;
+    mask-image: radial-gradient(ellipse 80% 60% at 60% 40%, black 30%, transparent 80%);
+  }
+  .circuit-lines {
+    position: absolute; inset: 0; overflow: hidden; opacity: 0.15;
+  }
+  .hero-content { max-width: 1200px; margin: 0 auto; padding: 0 2rem; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; position: relative; z-index: 2; width: 100%; }
+  .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(10,132,255,0.1); border: 1px solid rgba(10,132,255,0.3); border-radius: 50px; padding: 6px 14px; font-size: 0.78rem; font-weight: 600; color: var(--primary); letter-spacing: 1px; text-transform: uppercase; margin-bottom: 1.5rem; }
+  .hero-badge-dot { width: 6px; height: 6px; background: var(--primary); border-radius: 50%; animation: pulse 2s infinite; }
+  .hero-title { font-family: 'Rajdhani', sans-serif; font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 700; line-height: 1.1; margin-bottom: 1rem; letter-spacing: -0.5px; }
+  .hero-title span { color: var(--primary); }
+  .hero-title .accent { color: var(--accent); }
+  .hero-subtitle { font-size: 1.05rem; color: var(--text-muted); line-height: 1.7; margin-bottom: 2rem; font-weight: 400; }
+  .hero-stats { display: flex; gap: 2rem; margin-bottom: 2.5rem; }
+  .hero-stat { text-align: center; }
+  .hero-stat-num { font-family: 'Rajdhani', sans-serif; font-size: 1.8rem; font-weight: 700; color: var(--accent); line-height: 1; }
+  .hero-stat-label { font-size: 0.75rem; color: var(--text-dim); font-weight: 500; margin-top: 2px; letter-spacing: 0.5px; }
+  .hero-buttons { display: flex; flex-wrap: wrap; gap: 1rem; }
+  .btn-primary { background: var(--primary); color: white; border: none; border-radius: 8px; padding: 14px 28px; font-size: 0.95rem; font-weight: 600; cursor: pointer; transition: var(--transition); text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
+  .btn-primary:hover { background: var(--primary-dark); transform: translateY(-2px); box-shadow: 0 8px 25px rgba(10,132,255,0.4); }
+  .btn-outline { background: transparent; color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 13px 24px; font-size: 0.95rem; font-weight: 500; cursor: pointer; transition: var(--transition); text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
+  .btn-outline:hover { border-color: var(--primary); color: var(--primary); transform: translateY(-2px); }
+  .btn-accent { background: var(--accent); color: #050a14; border: none; border-radius: 8px; padding: 13px 24px; font-size: 0.95rem; font-weight: 700; cursor: pointer; transition: var(--transition); text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
+  .btn-accent:hover { background: var(--accent-dark); transform: translateY(-2px); box-shadow: 0 8px 25px rgba(255,214,10,0.35); }
+
+  /* Hero image */
+  .hero-visual { position: relative; display: flex; justify-content: center; align-items: center; }
+  .hero-img-frame {
+    position: relative; width: 380px; height: 420px;
+  }
+  .hero-img-ring {
+    position: absolute; inset: -20px;
+    border: 2px solid rgba(10,132,255,0.2);
+    border-radius: 50%;
+    animation: spin 20s linear infinite;
+  }
+  .hero-img-ring::before {
+    content: ''; position: absolute; top: -4px; left: 50%; transform: translateX(-50%);
+    width: 8px; height: 8px; background: var(--primary); border-radius: 50%;
+  }
+  .hero-img-ring2 {
+    position: absolute; inset: -40px;
+    border: 1px solid rgba(255,214,10,0.1);
+    border-radius: 50%;
+    animation: spin 30s linear infinite reverse;
+  }
+  .hero-img-ring2::before {
+    content: ''; position: absolute; bottom: -4px; left: 50%; transform: translateX(-50%);
+    width: 6px; height: 6px; background: var(--accent); border-radius: 50%;
+  }
+  .hero-img-bg {
+    position: absolute; inset: 0;
+    background: linear-gradient(135deg, rgba(10,132,255,0.15), rgba(0,30,80,0.8));
+    border-radius: 24px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+  }
+  .hero-img-bg::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cpath d='M20 100 L60 60 L80 80 L100 40 L120 60 L140 40 L160 70 L180 50' stroke='rgba(10,132,255,0.3)' fill='none' stroke-width='2'/%3E%3Ccircle cx='60' cy='60' r='4' fill='rgba(10,132,255,0.6)'/%3E%3Ccircle cx='100' cy='40' r='4' fill='rgba(255,214,10,0.6)'/%3E%3Ccircle cx='140' cy='40' r='4' fill='rgba(10,132,255,0.6)'/%3E%3C/svg%3E") center/cover;
+    opacity: 0.4;
+  }
+  .hero-placeholder {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 12px;
+  }
+  .hero-avatar-icon {
+    width: 120px; height: 120px;
+    background: linear-gradient(135deg, var(--primary), #0040a0);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 3rem; font-weight: 700; color: white;
+    border: 4px solid rgba(255,255,255,0.2);
+    box-shadow: 0 0 40px rgba(10,132,255,0.4);
+  }
+  .hero-placeholder-name { font-family: 'Rajdhani', sans-serif; font-size: 1.1rem; font-weight: 600; color: rgba(255,255,255,0.8); text-align: center; }
+  .hero-placeholder-role { font-size: 0.8rem; color: rgba(255,255,255,0.5); text-align: center; }
+
+  .floating-tag {
+    position: absolute; background: var(--surface); border: 1px solid var(--border);
+    border-radius: 10px; padding: 8px 14px; font-size: 0.78rem; font-weight: 600;
+    display: flex; align-items: center; gap: 6px; box-shadow: var(--glow);
+    animation: float 4s ease-in-out infinite;
+  }
+  .floating-tag .dot { width: 8px; height: 8px; border-radius: 50%; }
+  .tag-1 { top: 20px; left: -30px; animation-delay: 0s; }
+  .tag-2 { bottom: 60px; right: -30px; animation-delay: 1.5s; }
+  .tag-3 { top: 50%; left: -50px; animation-delay: 0.8s; transform: translateY(-50%); }
+
+  /* ===== SECTIONS ===== */
+  section { padding: 100px 2rem; }
+  .container { max-width: 1200px; margin: 0 auto; }
+  .section-label { font-size: 0.75rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--primary); margin-bottom: 1rem; display: flex; align-items: center; gap: 10px; }
+  .section-label::after { content: ''; flex: 1; max-width: 60px; height: 1px; background: var(--primary); }
+  .section-title { font-family: 'Rajdhani', sans-serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; line-height: 1.15; margin-bottom: 1.5rem; }
+  .section-title span { color: var(--primary); }
+  .section-desc { font-size: 1.05rem; color: var(--text-muted); line-height: 1.7; max-width: 600px; }
+
+  /* ===== ABOUT ===== */
+  .about-section { background: var(--dark2); }
+  .about-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: 5rem; align-items: center; }
+  .about-img-side { position: relative; }
+  .about-card-img {
+    background: linear-gradient(135deg, var(--surface), var(--dark3));
+    border: 1px solid var(--border);
+    border-radius: 20px; padding: 2.5rem;
+    text-align: center; position: relative; overflow: hidden;
+  }
+  .about-card-img::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+    background: linear-gradient(90deg, var(--primary), var(--accent));
+  }
+  .about-avatar-big {
+    width: 150px; height: 150px; margin: 0 auto 1.5rem;
+    background: linear-gradient(135deg, var(--primary), #003080);
+    border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    font-family: 'Rajdhani', sans-serif; font-size: 4rem; font-weight: 700; color: white;
+    border: 4px solid rgba(10,132,255,0.3); box-shadow: 0 0 40px rgba(10,132,255,0.3);
+  }
+  .about-name { font-family: 'Rajdhani', sans-serif; font-size: 1.4rem; font-weight: 700; margin-bottom: 4px; }
+  .about-role { font-size: 0.85rem; color: var(--primary); font-weight: 600; margin-bottom: 1.5rem; }
+  .about-info-row { display: flex; flex-direction: column; gap: 10px; text-align: left; }
+  .about-info-item { display: flex; align-items: center; gap: 10px; font-size: 0.85rem; color: var(--text-muted); }
+  .about-info-icon { color: var(--primary); font-size: 1rem; }
+  .about-exp-badge {
+    position: absolute; bottom: -15px; right: -15px;
+    background: var(--accent); color: #050a14;
+    border-radius: 50%; width: 80px; height: 80px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    font-family: 'Rajdhani', sans-serif; font-weight: 700; box-shadow: 0 4px 20px rgba(255,214,10,0.4);
+  }
+  .about-exp-badge .num { font-size: 1.6rem; line-height: 1; }
+  .about-exp-badge .label { font-size: 0.6rem; line-height: 1.2; text-align: center; }
+  .about-text p { font-size: 1rem; color: var(--text-muted); line-height: 1.8; margin-bottom: 1.2rem; }
+  .about-highlights { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 2rem 0; }
+  .about-highlight { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px; display: flex; align-items: center; gap: 10px; }
+  .about-highlight-icon { font-size: 1.5rem; }
+  .about-highlight-text { font-size: 0.85rem; font-weight: 600; color: var(--text); }
+
+  /* ===== SERVICES ===== */
+  .services-section { background: var(--dark); }
+  .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 3rem; }
+  .service-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 2rem;
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+    cursor: default;
+  }
+  .service-card::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: linear-gradient(135deg, rgba(10,132,255,0.05) 0%, transparent 60%);
+    opacity: 0; transition: var(--transition);
+  }
+  .service-card:hover { transform: translateY(-6px); border-color: var(--primary); box-shadow: var(--glow); }
+  .service-card:hover::before { opacity: 1; }
+  .service-icon-wrap {
+    width: 56px; height: 56px;
+    background: linear-gradient(135deg, rgba(10,132,255,0.15), rgba(10,132,255,0.05));
+    border: 1px solid rgba(10,132,255,0.3);
+    border-radius: 14px; display: flex; align-items: center; justify-content: center;
+    font-size: 1.8rem; margin-bottom: 1.2rem; transition: var(--transition);
+  }
+  .service-card:hover .service-icon-wrap { background: var(--primary); border-color: var(--primary); transform: scale(1.1) rotate(-5deg); }
+  .service-name { font-family: 'Rajdhani', sans-serif; font-size: 1.2rem; font-weight: 700; margin-bottom: 0.5rem; }
+  .service-desc { font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; }
+  .service-tag { display: inline-block; margin-top: 1rem; background: rgba(10,132,255,0.1); color: var(--primary); font-size: 0.72rem; font-weight: 600; padding: 4px 10px; border-radius: 50px; letter-spacing: 0.5px; }
+
+  /* ===== CERTIFICATIONS ===== */
+  .certs-section { background: var(--dark2); }
+  .certs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 3rem; }
+  .cert-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 2rem;
+    position: relative;
+    overflow: hidden;
+    transition: var(--transition);
+  }
+  .cert-card:hover { transform: translateY(-4px); box-shadow: var(--glow); border-color: var(--accent); }
+  .cert-ribbon {
+    position: absolute; top: 0; right: 0;
+    background: var(--accent);
+    color: #050a14;
+    font-size: 0.65rem; font-weight: 800;
+    padding: 4px 14px;
+    border-bottom-left-radius: 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .cert-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+  .cert-title { font-family: 'Rajdhani', sans-serif; font-size: 1.15rem; font-weight: 700; margin-bottom: 0.5rem; line-height: 1.3; }
+  .cert-desc { font-size: 0.82rem; color: var(--text-muted); line-height: 1.6; }
+  .cert-stars { color: var(--accent); font-size: 0.85rem; margin-top: 1rem; letter-spacing: 2px; }
+
+  /* ===== EXPERIENCE ===== */
+  .exp-section { background: var(--dark); }
+  .exp-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin-bottom: 4rem; }
+  .exp-stat-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px; padding: 2rem;
+    text-align: center; transition: var(--transition);
+  }
+  .exp-stat-card:hover { border-color: var(--primary); transform: translateY(-4px); }
+  .exp-stat-num { font-family: 'Bebas Neue', sans-serif; font-size: 3.5rem; color: var(--primary); line-height: 1; }
+  .exp-stat-suffix { font-family: 'Rajdhani', sans-serif; font-size: 1.5rem; color: var(--accent); }
+  .exp-stat-label { font-size: 0.85rem; color: var(--text-muted); margin-top: 8px; font-weight: 500; }
+  .timeline { position: relative; }
+  .timeline::before { content: ''; position: absolute; left: 20px; top: 0; bottom: 0; width: 2px; background: linear-gradient(180deg, var(--primary), rgba(10,132,255,0.1)); }
+  .timeline-item { position: relative; padding-left: 60px; margin-bottom: 2.5rem; }
+  .timeline-dot {
+    position: absolute; left: 12px; top: 4px;
+    width: 18px; height: 18px;
+    background: var(--dark2); border: 3px solid var(--primary);
+    border-radius: 50%; transition: var(--transition);
+  }
+  .timeline-item:hover .timeline-dot { background: var(--primary); box-shadow: 0 0 12px rgba(10,132,255,0.6); }
+  .timeline-year { font-size: 0.75rem; font-weight: 700; color: var(--primary); letter-spacing: 1px; text-transform: uppercase; margin-bottom: 4px; }
+  .timeline-title { font-family: 'Rajdhani', sans-serif; font-size: 1.15rem; font-weight: 700; margin-bottom: 4px; }
+  .timeline-desc { font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; }
+
+  /* ===== PORTFOLIO ===== */
+  .portfolio-section { background: var(--dark2); }
+  .portfolio-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 3rem; }
+  .portfolio-item {
+    position: relative; overflow: hidden;
+    border-radius: 14px; border: 1px solid var(--border);
+    aspect-ratio: 4/3;
+    background: var(--surface);
+    cursor: pointer; transition: var(--transition);
+  }
+  .portfolio-item:hover { border-color: var(--primary); transform: scale(1.02); }
+  .portfolio-item:hover .portfolio-overlay { opacity: 1; }
+  .portfolio-item:hover .portfolio-img-icon { transform: scale(1.1); }
+  .portfolio-img-icon {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 10px; transition: var(--transition);
+  }
+  .portfolio-img-icon .big-icon { font-size: 3.5rem; opacity: 0.4; }
+  .portfolio-img-icon .label { font-size: 0.8rem; color: var(--text-dim); font-weight: 500; }
+  .portfolio-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(to top, rgba(10,60,180,0.9), transparent);
+    opacity: 0; transition: var(--transition);
+    display: flex; align-items: flex-end; padding: 1.5rem;
+  }
+  .portfolio-overlay-text { }
+  .portfolio-overlay-title { font-family: 'Rajdhani', sans-serif; font-size: 1.1rem; font-weight: 700; color: white; }
+  .portfolio-overlay-sub { font-size: 0.78rem; color: rgba(255,255,255,0.7); }
+  .portfolio-upload-note { text-align: center; margin-top: 2rem; padding: 1.5rem; background: rgba(10,132,255,0.05); border: 1px dashed rgba(10,132,255,0.3); border-radius: 12px; color: var(--text-dim); font-size: 0.875rem; }
+
+  /* ===== TESTIMONIALS ===== */
+  .testimonials-section { background: var(--dark); }
+  .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 3rem; }
+  .testimonial-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 16px; padding: 2rem; position: relative; overflow: hidden;
+    transition: var(--transition);
+  }
+  .testimonial-card:hover { transform: translateY(-4px); box-shadow: var(--glow); border-color: var(--primary); }
+  .testimonial-quote { font-size: 3rem; color: var(--primary); opacity: 0.3; line-height: 1; margin-bottom: 0.5rem; font-family: Georgia, serif; }
+  .testimonial-text { font-size: 0.9rem; color: var(--text-muted); line-height: 1.7; margin-bottom: 1.5rem; font-style: italic; }
+  .testimonial-author { display: flex; align-items: center; gap: 12px; }
+  .testimonial-avatar { width: 44px; height: 44px; border-radius: 50%; background: linear-gradient(135deg, var(--primary), #003080); display: flex; align-items: center; justify-content: center; font-family: 'Rajdhani', sans-serif; font-weight: 700; color: white; font-size: 1.1rem; border: 2px solid rgba(10,132,255,0.3); }
+  .testimonial-name { font-weight: 600; font-size: 0.9rem; }
+  .testimonial-location { font-size: 0.78rem; color: var(--text-dim); }
+  .testimonial-stars { color: var(--accent); font-size: 0.9rem; letter-spacing: 2px; margin-top: 4px; }
+
+  /* ===== CONTACT ===== */
+  .contact-section { background: var(--dark2); }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: 4rem; }
+  .contact-info { display: flex; flex-direction: column; gap: 1.5rem; }
+  .contact-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 14px; padding: 1.5rem;
+    display: flex; align-items: flex-start; gap: 1rem;
+    transition: var(--transition);
+  }
+  .contact-card:hover { border-color: var(--primary); transform: translateX(4px); }
+  .contact-card-icon {
+    width: 44px; height: 44px; flex-shrink: 0;
+    background: rgba(10,132,255,0.1); border: 1px solid rgba(10,132,255,0.2);
+    border-radius: 10px; display: flex; align-items: center; justify-content: center;
+    font-size: 1.3rem;
+  }
+  .contact-card-label { font-size: 0.75rem; color: var(--text-dim); font-weight: 600; letter-spacing: 0.5px; text-transform: uppercase; }
+  .contact-card-value { font-size: 0.95rem; font-weight: 500; color: var(--text); margin-top: 2px; }
+  .contact-card-value a { color: var(--text); text-decoration: none; transition: var(--transition); }
+  .contact-card-value a:hover { color: var(--primary); }
+  .whatsapp-btn {
+    display: flex; align-items: center; gap: 10px;
+    background: #25D366; color: white; border: none; border-radius: 10px;
+    padding: 14px 24px; font-size: 1rem; font-weight: 600; cursor: pointer;
+    text-decoration: none; transition: var(--transition); margin-top: 0.5rem;
+    justify-content: center;
+  }
+  .whatsapp-btn:hover { background: #1ebe5d; transform: translateY(-2px); box-shadow: 0 6px 20px rgba(37,211,102,0.4); }
+  .contact-form { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 2.5rem; }
+  .form-title { font-family: 'Rajdhani', sans-serif; font-size: 1.5rem; font-weight: 700; margin-bottom: 1.5rem; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .form-group { margin-bottom: 1.2rem; }
+  .form-label { display: block; font-size: 0.8rem; font-weight: 600; color: var(--text-muted); margin-bottom: 6px; letter-spacing: 0.3px; }
+  .form-input, .form-textarea, .form-select {
+    width: 100%; background: var(--dark);
+    border: 1px solid var(--border); border-radius: 8px;
+    padding: 12px 14px; color: var(--text); font-size: 0.9rem;
+    font-family: 'Inter', sans-serif; transition: var(--transition); outline: none;
+  }
+  .form-input:focus, .form-textarea:focus, .form-select:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(10,132,255,0.1); }
+  .form-textarea { resize: vertical; min-height: 120px; }
+  .form-select { cursor: pointer; }
+  .form-submit { width: 100%; background: var(--primary); color: white; border: none; border-radius: 10px; padding: 15px; font-size: 1rem; font-weight: 700; cursor: pointer; transition: var(--transition); font-family: 'Rajdhani', sans-serif; letter-spacing: 0.5px; }
+  .form-submit:hover { background: var(--primary-dark); transform: translateY(-2px); box-shadow: 0 8px 25px rgba(10,132,255,0.4); }
+  .form-success { display: none; text-align: center; padding: 2rem; }
+  .form-success.show { display: block; }
+  .form-success-icon { font-size: 3rem; margin-bottom: 1rem; }
+  .form-success-text { color: var(--text-muted); }
+
+  /* ===== CTA BANNER ===== */
+  .cta-section {
+    background: linear-gradient(135deg, var(--primary), #003090);
+    padding: 80px 2rem; text-align: center; position: relative; overflow: hidden;
+  }
+  .cta-section::before {
+    content: ''; position: absolute; inset: 0;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M10 50 L25 20 L40 40 L55 10 L70 30 L85 15 L95 35' stroke='rgba(255,255,255,0.1)' fill='none' stroke-width='1.5'/%3E%3Ccircle cx='25' cy='20' r='2' fill='rgba(255,255,255,0.2)'/%3E%3Ccircle cx='55' cy='10' r='2' fill='rgba(255,214,10,0.4)'/%3E%3C/svg%3E") center/cover;
+  }
+  .cta-content { position: relative; z-index: 1; max-width: 700px; margin: 0 auto; }
+  .cta-title { font-family: 'Rajdhani', sans-serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; color: white; margin-bottom: 1rem; }
+  .cta-desc { color: rgba(255,255,255,0.8); font-size: 1.05rem; margin-bottom: 2rem; }
+  .cta-buttons { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
+  .cta-btn-white { background: white; color: var(--primary); border: none; border-radius: 8px; padding: 14px 32px; font-size: 0.95rem; font-weight: 700; cursor: pointer; transition: var(--transition); text-decoration: none; }
+  .cta-btn-white:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(0,0,0,0.3); }
+  .cta-btn-outline { background: transparent; color: white; border: 2px solid rgba(255,255,255,0.5); border-radius: 8px; padding: 12px 28px; font-size: 0.95rem; font-weight: 600; cursor: pointer; transition: var(--transition); text-decoration: none; }
+  .cta-btn-outline:hover { border-color: white; background: rgba(255,255,255,0.1); transform: translateY(-2px); }
+
+  /* ===== FOOTER ===== */
+  footer { background: var(--dark3); border-top: 1px solid var(--border); padding: 60px 2rem 30px; }
+  .footer-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; margin-bottom: 3rem; }
+  .footer-brand-name { font-family: 'Rajdhani', sans-serif; font-size: 1.4rem; font-weight: 700; margin-bottom: 0.5rem; }
+  .footer-brand-desc { font-size: 0.875rem; color: var(--text-muted); line-height: 1.7; }
+  .footer-social { display: flex; gap: 10px; margin-top: 1.5rem; }
+  .footer-social-link { width: 36px; height: 36px; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--text-muted); text-decoration: none; font-size: 1rem; transition: var(--transition); }
+  .footer-social-link:hover { background: var(--primary); border-color: var(--primary); color: white; }
+  .footer-col h4 { font-family: 'Rajdhani', sans-serif; font-size: 1rem; font-weight: 700; margin-bottom: 1.2rem; letter-spacing: 0.5px; }
+  .footer-links { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+  .footer-links a { color: var(--text-muted); text-decoration: none; font-size: 0.875rem; transition: var(--transition); }
+  .footer-links a:hover { color: var(--primary); padding-left: 4px; }
+  .footer-bottom { max-width: 1200px; margin: 0 auto; padding-top: 2rem; border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+  .footer-copy { font-size: 0.82rem; color: var(--text-dim); }
+  .footer-accent { color: var(--primary); }
+
+  /* ===== SCROLL ANIMATIONS ===== */
+  .fade-up { opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s; }
+  .fade-up.visible { opacity: 1; transform: translateY(0); }
+  .fade-left { opacity: 0; transform: translateX(-30px); transition: opacity 0.6s, transform 0.6s; }
+  .fade-left.visible { opacity: 1; transform: translateX(0); }
+  .fade-right { opacity: 0; transform: translateX(30px); transition: opacity 0.6s, transform 0.6s; }
+  .fade-right.visible { opacity: 1; transform: translateX(0); }
+  [data-delay="1"] { transition-delay: 0.1s; }
+  [data-delay="2"] { transition-delay: 0.2s; }
+  [data-delay="3"] { transition-delay: 0.3s; }
+  [data-delay="4"] { transition-delay: 0.4s; }
+  [data-delay="5"] { transition-delay: 0.5s; }
+  [data-delay="6"] { transition-delay: 0.6s; }
+
+  /* ===== KEYFRAMES ===== */
+  @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.5;transform:scale(1.3)} }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-12px)} }
+  @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
+
+  /* ===== SCROLL TO TOP ===== */
+  .scroll-top {
+    position: fixed; bottom: 30px; right: 30px;
+    width: 44px; height: 44px;
+    background: var(--primary); color: white;
+    border: none; border-radius: 50%;
+    cursor: pointer; font-size: 1.2rem;
+    display: flex; align-items: center; justify-content: center;
+    transition: var(--transition); z-index: 900;
+    opacity: 0; pointer-events: none;
+    box-shadow: 0 4px 15px rgba(10,132,255,0.4);
+  }
+  .scroll-top.visible { opacity: 1; pointer-events: all; }
+  .scroll-top:hover { transform: translateY(-3px); box-shadow: 0 8px 25px rgba(10,132,255,0.5); }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 1024px) {
+    .services-grid { grid-template-columns: repeat(2, 1fr); }
+    .certs-grid { grid-template-columns: repeat(2, 1fr); }
+    .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .exp-stats { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 768px) {
+    .nav-links, .nav-cta { display: none; }
+    .hamburger { display: flex; }
+    .hero-content { grid-template-columns: 1fr; text-align: center; gap: 3rem; }
+    .hero-visual { order: -1; }
+    .hero-img-frame { width: 280px; height: 320px; }
+    .hero-buttons { justify-content: center; }
+    .hero-stats { justify-content: center; }
+    .about-grid { grid-template-columns: 1fr; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .services-grid { grid-template-columns: 1fr; }
+    .certs-grid { grid-template-columns: 1fr; }
+    .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
+    .testimonials-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .about-highlights { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    .footer-bottom { flex-direction: column; text-align: center; }
+    .tag-1, .tag-2, .tag-3 { display: none; }
+    .exp-stats { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 480px) {
+    section { padding: 70px 1.5rem; }
+    .portfolio-grid { grid-template-columns: 1fr; }
+    .cta-buttons { flex-direction: column; align-items: center; }
+    .hero-img-frame { width: 240px; height: 280px; }
+  }
+
+  /* Light mode fixes */
+  .light-mode .hero-bg {
+    background: radial-gradient(ellipse 80% 60% at 70% 40%, rgba(10,132,255,0.08) 0%, transparent 70%), var(--dark);
+  }
+  .light-mode .form-input, .light-mode .form-textarea, .light-mode .form-select {
+    background: var(--dark3); color: var(--text);
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <div class="nav-logo-icon">⚡</div>
+      <span class="nav-logo-text">M. Mujeeb Ur Rehman</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle">🌙 Dark</button>
+      <a href="#contact" class="nav-cta">Hire Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMobile()">About</a>
+  <a href="#services" onclick="closeMobile()">Services</a>
+  <a href="#certifications" onclick="closeMobile()">Certifications</a>
+  <a href="#experience" onclick="closeMobile()">Experience</a>
+  <a href="#portfolio" onclick="closeMobile()">Portfolio</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <!-- Animated SVG circuit lines -->
+  <svg class="circuit-lines" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+    <path d="M0 200 H200 V400 H400 V200 H700" stroke="#0a84ff" stroke-width="1.5" fill="none" stroke-dasharray="8 6">
+      <animate attributeName="stroke-dashoffset" values="0;-100" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M800 0 V150 H1000 V300 H1200" stroke="#0a84ff" stroke-width="1" fill="none" stroke-dasharray="6 8">
+      <animate attributeName="stroke-dashoffset" values="0;100" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M100 600 H300 V700 H600" stroke="#ffd60a" stroke-width="1" fill="none" stroke-dasharray="5 10" opacity="0.6">
+      <animate attributeName="stroke-dashoffset" values="0;-80" dur="5s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="200" cy="200" r="5" fill="#0a84ff" opacity="0.6">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="400" cy="200" r="4" fill="#ffd60a" opacity="0.5">
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1000" cy="300" r="5" fill="#0a84ff" opacity="0.6">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="3s" repeatCount="indefinite"/>
+    </circle>
+  </svg>
+
+  <div class="hero-content">
+    <div class="hero-text">
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        Available for Projects
+      </div>
+      <h1 class="hero-title">
+        Professional <span>Electrical</span> &<br>
+        <span class="accent">Technical</span> Services
+      </h1>
+      <p class="hero-subtitle">
+        Expert in Solar Installation, CCTV Systems, Electrical Wiring,<br>
+        Air Conditioning, and Complete Technical Maintenance Solutions.
+      </p>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-num">8+</div>
+          <div class="hero-stat-label">Years Exp.</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">200+</div>
+          <div class="hero-stat-label">Projects</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">5</div>
+          <div class="hero-stat-label">Diplomas</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">98%</div>
+          <div class="hero-stat-label">Satisfaction</div>
+        </div>
+      </div>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn-primary">⚡ Hire Me</a>
+        <a href="#contact" class="btn-accent">📞 Contact Me</a>
+        <a href="#certifications" class="btn-outline">🏆 View Certifications</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-img-frame">
+        <div class="hero-img-ring"></div>
+        <div class="hero-img-ring2"></div>
+        <div class="hero-img-bg">
+          <div class="hero-placeholder">
+            <div class="hero-avatar-icon">MR</div>
+            <div class="hero-placeholder-name">Muhammad Mujeeb Ur Rehman</div>
+            <div class="hero-placeholder-role">Electrical & Technical Expert</div>
+          </div>
+        </div>
+        <div class="floating-tag tag-1">
+          <div class="dot" style="background:#22c55e"></div>
+          Solar Expert
+        </div>
+        <div class="floating-tag tag-2">
+          <div class="dot" style="background:#ffd60a"></div>
+          CCTV Specialist
+        </div>
+        <div class="floating-tag tag-3">
+          <div class="dot" style="background:#0a84ff"></div>
+          AC Technician
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-side fade-left">
+        <div class="about-card-img">
+          <div class="about-avatar-big">MR</div>
+          <div class="about-name">Muhammad Mujeeb Ur Rehman</div>
+          <div class="about-role">⚡ Electrical & Technical Expert</div>
+          <div class="about-info-row">
+            <div class="about-info-item">
+              <span class="about-info-icon">📍</span>
+              <span>Pakistan</span>
+            </div>
+            <div class="about-info-item">
+              <span class="about-info-icon">🎓</span>
+              <span>5+ Technical Diplomas & Certifications</span>
+            </div>
+            <div class="about-info-item">
+              <span class="about-info-icon">💼</span>
+              <span>8+ Years Professional Experience</span>
+            </div>
+            <div class="about-info-item">
+              <span class="about-info-icon">⭐</span>
+              <span>200+ Completed Projects</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-exp-badge">
+          <div class="num">8+</div>
+          <div class="label">Years<br>Exp</div>
+        </div>
+      </div>
+
+      <div class="about-text fade-right">
+        <div class="section-label">About Me</div>
+        <h2 class="section-title">Expert Who <span>Delivers Results</span></h2>
+        <p>
+          Muhammad Mujeeb Ur Rehman is a highly skilled and certified electrical technician with over 8 years of hands-on experience in residential, commercial, and industrial electrical projects across Pakistan.
+        </p>
+        <p>
+          With a solid foundation in Electrical Technology and Refrigeration & Air Conditioning, Mujeeb delivers professional, safe, and code-compliant electrical solutions. His expertise spans from solar panel installation and CCTV systems to air conditioning and inverter backup systems.
+        </p>
+        <p>
+          Known for precision, reliability, and exceptional customer satisfaction, he approaches every project with meticulous attention to safety standards, efficient execution, and lasting quality workmanship.
+        </p>
+
+        <div class="about-highlights">
+          <div class="about-highlight">
+            <span class="about-highlight-icon">⚡</span>
+            <span class="about-highlight-text">Certified Electrician</span>
+          </div>
+          <div class="about-highlight">
+            <span class="about-highlight-icon">☀️</span>
+            <span class="about-highlight-text">Solar Installation Pro</span>
+          </div>
+          <div class="about-highlight">
+            <span class="about-highlight-icon">📹</span>
+            <span class="about-highlight-text">CCTV Specialist</span>
+          </div>
+          <div class="about-highlight">
+            <span class="about-highlight-icon">❄️</span>
+            <span class="about-highlight-text">AC/Refrigeration Tech</span>
+          </div>
+        </div>
+
+        <a href="#contact" class="btn-primary">📞 Get In Touch</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services-section" id="services">
+  <div class="container">
+    <div class="fade-up" style="text-align:center; max-width:600px; margin:0 auto 1rem;">
+      <div class="section-label" style="justify-content:center">What I Do</div>
+      <h2 class="section-title">Professional <span>Services</span> I Offer</h2>
+      <p class="section-desc" style="margin:0 auto">Comprehensive electrical and technical services with guaranteed quality, safety compliance, and customer satisfaction.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card fade-up" data-delay="1">
+        <div class="service-icon-wrap">🔌</div>
+        <div class="service-name">Electrical Wiring</div>
+        <div class="service-desc">Complete residential and commercial electrical wiring with proper load calculations, circuit breakers, and safety compliance for all building types.</div>
+        <span class="service-tag">Residential & Commercial</span>
+      </div>
+      <div class="service-card fade-up" data-delay="2">
+        <div class="service-icon-wrap">☀️</div>
+        <div class="service-name">Solar Panel Installation</div>
+        <div class="service-desc">Professional solar energy system design and installation including on-grid, off-grid, and hybrid setups to maximize energy efficiency and savings.</div>
+        <span class="service-tag">Renewable Energy</span>
+      </div>
+      <div class="service-card fade-up" data-delay="3">
+        <div class="service-icon-wrap">📹</div>
+        <div class="service-name">CCTV Camera Systems</div>
+        <div class="service-desc">Complete security surveillance solutions including IP and analog cameras, DVR/NVR setup, remote monitoring configuration, and network integration.</div>
+        <span class="service-tag">Security Systems</span>
+      </div>
+      <div class="service-card fade-up" data-delay="4">
+        <div class="service-icon-wrap">❄️</div>
+        <div class="service-name">Air Conditioner Services</div>
+        <div class="service-desc">Professional AC installation, gas refilling, PCB repair, compressor replacement, and complete maintenance for all brands and types of air conditioners.</div>
+        <span class="service-tag">All Brands</span>
+      </div>
+      <div class="service-card fade-up" data-delay="5">
+        <div class="service-icon-wrap">🧊</div>
+        <div class="service-name">Refrigerator Repair</div>
+        <div class="service-desc">Expert repair and maintenance of all refrigerator brands including compressor work, gas charging, thermostat replacement, and cooling system diagnostics.</div>
+        <span class="service-tag">Home Appliances</span>
+      </div>
+      <div class="service-card fade-up" data-delay="6">
+        <div class="service-icon-wrap">🔍</div>
+        <div class="service-name">Electrical Troubleshooting</div>
+        <div class="service-desc">Advanced fault detection and diagnosis using professional testing equipment to identify and resolve complex electrical faults safely and efficiently.</div>
+        <span class="service-tag">Diagnostics</span>
+      </div>
+      <div class="service-card fade-up" data-delay="1">
+        <div class="service-icon-wrap">🏗️</div>
+        <div class="service-name">Commercial Projects</div>
+        <div class="service-desc">Full-scale commercial electrical projects including industrial wiring, panel installation, load distribution systems, and compliance inspections.</div>
+        <span class="service-tag">Industrial Grade</span>
+      </div>
+      <div class="service-card fade-up" data-delay="2">
+        <div class="service-icon-wrap">🔋</div>
+        <div class="service-name">Inverter & Backup Systems</div>
+        <div class="service-desc">Installation and maintenance of UPS, inverters, and battery backup systems to ensure uninterrupted power supply for homes and businesses.</div>
+        <span class="service-tag">Power Backup</span>
+      </div>
+      <div class="service-card fade-up" data-delay="3">
+        <div class="service-icon-wrap">🛠️</div>
+        <div class="service-name">Technical Maintenance</div>
+        <div class="service-desc">Scheduled preventive maintenance programs for all electrical systems, ensuring optimal performance, longevity, and safety of your installations.</div>
+        <span class="service-tag">Preventive Care</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section class="certs-section" id="certifications">
+  <div class="container">
+    <div class="fade-up" style="text-align:center; max-width:600px; margin:0 auto 1rem;">
+      <div class="section-label" style="justify-content:center">Qualifications</div>
+      <h2 class="section-title">Diplomas & <span>Certifications</span></h2>
+      <p class="section-desc" style="margin:0 auto">Professionally trained and certified across multiple technical disciplines, ensuring top-standard service delivery.</p>
+    </div>
+
+    <div class="certs-grid" style="margin-top:3rem;">
+      <div class="cert-card fade-up" data-delay="1">
+        <div class="cert-ribbon">DIPLOMA</div>
+        <div class="cert-icon">⚡</div>
+        <div class="cert-title">Diploma in Electrical Technology</div>
+        <div class="cert-desc">Comprehensive training in electrical systems, circuit design, wiring standards, and safety protocols for residential and industrial installations.</div>
+        <div class="cert-stars">★★★★★</div>
+      </div>
+      <div class="cert-card fade-up" data-delay="2">
+        <div class="cert-ribbon">DIPLOMA</div>
+        <div class="cert-icon">❄️</div>
+        <div class="cert-title">Diploma in Refrigeration & Air Conditioning</div>
+        <div class="cert-desc">Specialized certification covering HVAC systems, refrigerant handling, compressor technology, and AC installation and maintenance procedures.</div>
+        <div class="cert-stars">★★★★★</div>
+      </div>
+      <div class="cert-card fade-up" data-delay="3">
+        <div class="cert-ribbon">CERT</div>
+        <div class="cert-icon">📹</div>
+        <div class="cert-title">CCTV Installation & Maintenance</div>
+        <div class="cert-desc">Professional certification in security camera systems, network video recording, IP surveillance, and remote monitoring configuration.</div>
+        <div class="cert-stars">★★★★★</div>
+      </div>
+      <div class="cert-card fade-up" data-delay="4">
+        <div class="cert-ribbon">CERT</div>
+        <div class="cert-icon">🏆</div>
+        <div class="cert-title">Technical Electrical Certifications</div>
+        <div class="cert-desc">Multiple advanced technical certifications in electrical engineering principles, panel wiring, load calculations, and code compliance inspection.</div>
+        <div class="cert-stars">★★★★★</div>
+      </div>
+      <div class="cert-card fade-up" data-delay="5">
+        <div class="cert-ribbon">TRAINING</div>
+        <div class="cert-icon">☀️</div>
+        <div class="cert-title">Solar Installation Training</div>
+        <div class="cert-desc">Hands-on training and experience in solar PV system design, installation of panels, inverters, batteries, and off-grid/on-grid configurations.</div>
+        <div class="cert-stars">★★★★★</div>
+      </div>
+      <div class="cert-card fade-up" data-delay="6">
+        <div class="cert-ribbon">PRO</div>
+        <div class="cert-icon">🔋</div>
+        <div class="cert-title">Inverter & UPS Systems</div>
+        <div class="cert-desc">Professional training in backup power systems, battery bank configurations, inverter installation, and maintenance for reliable power continuity.</div>
+        <div class="cert-stars">★★★★★</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="exp-section" id="experience">
+  <div class="container">
+    <div class="fade-up" style="max-width:600px; margin-bottom:3rem;">
+      <div class="section-label">Career</div>
+      <h2 class="section-title">Professional <span>Experience</span></h2>
+      <p class="section-desc">A proven track record across diverse electrical and technical projects, serving hundreds of satisfied clients.</p>
+    </div>
+
+    <div class="exp-stats">
+      <div class="exp-stat-card fade-up" data-delay="1">
+        <div class="exp-stat-num">8<span class="exp-stat-suffix">+</span></div>
+        <div class="exp-stat-label">Years of Experience</div>
+      </div>
+      <div class="exp-stat-card fade-up" data-delay="2">
+        <div class="exp-stat-num">200<span class="exp-stat-suffix">+</span></div>
+        <div class="exp-stat-label">Projects Completed</div>
+      </div>
+      <div class="exp-stat-card fade-up" data-delay="3">
+        <div class="exp-stat-num">50<span class="exp-stat-suffix">+</span></div>
+        <div class="exp-stat-label">Solar Installations</div>
+      </div>
+      <div class="exp-stat-card fade-up" data-delay="4">
+        <div class="exp-stat-num">98<span class="exp-stat-suffix">%</span></div>
+        <div class="exp-stat-label">Client Satisfaction</div>
+      </div>
+    </div>
+
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:4rem; align-items:start;">
+      <div class="timeline fade-left">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">2016 – PRESENT</div>
+          <div class="timeline-title">Lead Electrical Technician</div>
+          <div class="timeline-desc">Providing comprehensive electrical, solar, CCTV, and HVAC services to residential and commercial clients across Pakistan with exceptional quality standards.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">2018 – PRESENT</div>
+          <div class="timeline-title">Solar Installation Specialist</div>
+          <div class="timeline-desc">Designed and installed 50+ solar energy systems including hybrid, on-grid, and off-grid setups, helping clients achieve energy independence and reduce electricity costs.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">2017 – PRESENT</div>
+          <div class="timeline-title">CCTV & Security Systems Expert</div>
+          <div class="timeline-desc">Installed and configured comprehensive surveillance systems for homes, businesses, and commercial properties, enhancing security through advanced technology.</div>
+        </div>
+      </div>
+      <div class="timeline fade-right">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">2016 – PRESENT</div>
+          <div class="timeline-title">AC & Refrigeration Technician</div>
+          <div class="timeline-desc">Expert maintenance and repair of air conditioning systems and refrigeration equipment for residential and commercial clients with certified refrigerant handling.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">2016 – PRESENT</div>
+          <div class="timeline-title">Commercial Electrical Projects</div>
+          <div class="timeline-desc">Managed full-scale commercial wiring projects including panel upgrades, three-phase power systems, and industrial electrical installations to code standards.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">2019 – PRESENT</div>
+          <div class="timeline-title">Backup Power Systems</div>
+          <div class="timeline-desc">Installation and maintenance of UPS, inverter, and battery systems ensuring reliable backup power for homes and critical commercial operations.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="portfolio-section" id="portfolio">
+  <div class="container">
+    <div class="fade-up" style="text-align:center; max-width:600px; margin:0 auto 1rem;">
+      <div class="section-label" style="justify-content:center">My Work</div>
+      <h2 class="section-title">Project <span>Portfolio</span></h2>
+      <p class="section-desc" style="margin:0 auto">A showcase of completed projects demonstrating expertise across diverse electrical and technical disciplines.</p>
+    </div>
+
+    <div class="portfolio-grid" style="margin-top:3rem;">
+      <div class="portfolio-item fade-up" data-delay="1">
+        <div class="portfolio-img-icon">
+          <div class="big-icon">☀️</div>
+          <div class="label">Solar Installation</div>
+        </div>
+        <div class="portfolio-overlay">
+          <div class="portfolio-overlay-text">
+            <div class="portfolio-overlay-title">Solar Panel System</div>
+            <div class="portfolio-overlay-sub">5KW Hybrid Setup · Residential</div>
+          </div>
+        </div>
+      </div>
+      <div class="portfolio-item fade-up" data-delay="2">
+        <div class="portfolio-img-icon">
+          <div class="big-icon">⚡</div>
+          <div class="label">Electrical Panel</div>
+        </div>
+        <div class="portfolio-overlay">
+          <div class="portfolio-overlay-text">
+            <div class="portfolio-overlay-title">Distribution Panel</div>
+            <div class="portfolio-overlay-sub">Commercial Wiring · 3-Phase</div>
+          </div>
+        </div>
+      </div>
+      <div class="portfolio-item fade-up" data-delay="3">
+        <div class="portfolio-img-icon">
+          <div class="big-icon">📹</div>
+          <div class="label">CCTV System</div>
+        </div>
+        <div class="portfolio-overlay">
+          <div class="portfolio-overlay-text">
+            <div class="portfolio-overlay-title">16-Camera CCTV</div>
+            <div class="portfolio-overlay-sub">IP Cameras · NVR Setup</div>
+          </div>
+        </div>
+      </div>
+      <div class="portfolio-item fade-up" data-delay="4">
+        <div class="portfolio-img-icon">
+          <div class="big-icon">🔌</div>
+          <div class="label">House Wiring</div>
+        </div>
+        <div class="portfolio-overlay">
+          <div class="portfolio-overlay-text">
+            <div class="portfolio-overlay-title">Full House Rewiring</div>
+            <div class="portfolio-overlay-sub">Residential · 4 Bedrooms</div>
+          </div>
+        </div>
+      </div>
+      <div class="portfolio-item fade-up" data-delay="5">
+        <div class="portfolio-img-icon">
+          <div class="big-icon">❄️</div>
+          <div class="label">AC Installation</div>
+        </div>
+        <div class="portfolio-overlay">
+          <div class="portfolio-overlay-text">
+            <div class="portfolio-overlay-title">Multi-Split AC System</div>
+            <div class="portfolio-overlay-sub">Commercial · 5 Units</div>
+          </div>
+        </div>
+      </div>
+      <div class="portfolio-item fade-up" data-delay="6">
+        <div class="portfolio-img-icon">
+          <div class="big-icon">🔋</div>
+          <div class="label">Backup System</div>
+        </div>
+        <div class="portfolio-overlay">
+          <div class="portfolio-overlay-text">
+            <div class="portfolio-overlay-title">Inverter Backup</div>
+            <div class="portfolio-overlay-sub">10KVA UPS · Battery Bank</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="portfolio-upload-note fade-up">
+      📷 <strong>Project photos coming soon.</strong> Contact to discuss your project or request a portfolio of completed work.
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section" id="testimonials">
+  <div class="container">
+    <div class="fade-up" style="text-align:center; max-width:600px; margin:0 auto 1rem;">
+      <div class="section-label" style="justify-content:center">Reviews</div>
+      <h2 class="section-title">What <span>Clients Say</span></h2>
+      <p class="section-desc" style="margin:0 auto">Real feedback from satisfied clients who trust Mujeeb for their electrical and technical needs.</p>
+    </div>
+
+    <div class="testimonials-grid" style="margin-top:3rem;">
+      <div class="testimonial-card fade-up" data-delay="1">
+        <div class="testimonial-quote">"</div>
+        <p class="testimonial-text">Mujeeb installed a complete 5KW solar system at my home. His work is impeccable — perfectly clean wiring, everything explained clearly, and the system works flawlessly. Highly professional!</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">AR</div>
+          <div>
+            <div class="testimonial-name">Ahmad Raza</div>
+            <div class="testimonial-location">Lahore, Pakistan</div>
+            <div class="testimonial-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card fade-up" data-delay="2">
+        <div class="testimonial-quote">"</div>
+        <p class="testimonial-text">Excellent CCTV installation for my shop. He set up 8 cameras with remote monitoring — I can watch my shop from anywhere. Very affordable and the quality of work is outstanding.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">SK</div>
+          <div>
+            <div class="testimonial-name">Sana Khan</div>
+            <div class="testimonial-location">Islamabad, Pakistan</div>
+            <div class="testimonial-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card fade-up" data-delay="3">
+        <div class="testimonial-quote">"</div>
+        <p class="testimonial-text">My AC wasn't cooling properly for months. Mujeeb diagnosed the issue immediately — gas leak and faulty capacitor. Fixed within hours. Now it works perfectly. Highly recommend for AC work!</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">MJ</div>
+          <div>
+            <div class="testimonial-name">Muhammad Jameel</div>
+            <div class="testimonial-location">Rawalpindi, Pakistan</div>
+            <div class="testimonial-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<div class="cta-section">
+  <div class="cta-content fade-up">
+    <h2 class="cta-title">Ready to Start Your Project?</h2>
+    <p class="cta-desc">Get a free consultation and quote for your electrical or technical project. Professional, reliable, and affordable services.</p>
+    <div class="cta-buttons">
+      <a href="#contact" class="cta-btn-white">⚡ Get Free Quote</a>
+      <a href="https://wa.me/92300000000" class="cta-btn-outline" target="_blank">💬 WhatsApp Now</a>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="fade-up" style="max-width:600px; margin-bottom:3rem;">
+      <div class="section-label">Get In Touch</div>
+      <h2 class="section-title">Contact <span>Me</span></h2>
+      <p class="section-desc">Ready to discuss your project? Reach out via any of the methods below and get a free consultation.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info fade-left">
+        <div class="contact-card">
+          <div class="contact-card-icon">📞</div>
+          <div>
+            <div class="contact-card-label">Phone</div>
+            <div class="contact-card-value"><a href="tel:+923000000000">+92 300 000 0000</a></div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-icon">✉️</div>
+          <div>
+            <div class="contact-card-label">Email</div>
+            <div class="contact-card-value"><a href="mailto:mujeeb@email.com">mujeeb.rehman@email.com</a></div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-icon">📍</div>
+          <div>
+            <div class="contact-card-label">Location</div>
+            <div class="contact-card-value">Pakistan · Available for All Cities</div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-icon">🕐</div>
+          <div>
+            <div class="contact-card-label">Working Hours</div>
+            <div class="contact-card-value">Mon–Sat: 8:00 AM – 8:00 PM</div>
+          </div>
+        </div>
+
+        <a href="https://wa.me/92300000000" class="whatsapp-btn" target="_blank">
+          💬 Chat on WhatsApp
+        </a>
+
+        <div style="display:flex; gap:10px; margin-top:0.5rem;">
+          <a href="#" class="footer-social-link" title="Facebook">📘</a>
+          <a href="#" class="footer-social-link" title="Instagram">📸</a>
+          <a href="#" class="footer-social-link" title="LinkedIn">💼</a>
+          <a href="#" class="footer-social-link" title="YouTube">▶️</a>
+        </div>
+      </div>
+
+      <div class="contact-form fade-right">
+        <div class="form-title">Send a Message</div>
+        <div id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Your Name *</label>
+              <input type="text" class="form-input" id="fname" placeholder="Muhammad Ali">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Phone Number *</label>
+              <input type="tel" class="form-input" id="fphone" placeholder="+92 300 000 0000">
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email Address</label>
+            <input type="email" class="form-input" id="femail" placeholder="your@email.com">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Service Required *</label>
+            <select class="form-select" id="fservice">
+              <option value="">-- Select a Service --</option>
+              <option>Electrical Wiring</option>
+              <option>Solar Panel Installation</option>
+              <option>CCTV Camera System</option>
+              <option>Air Conditioner Service</option>
+              <option>Refrigerator Repair</option>
+              <option>Electrical Troubleshooting</option>
+              <option>Commercial Electrical Project</option>
+              <option>Inverter & Backup System</option>
+              <option>Technical Maintenance</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Project Details *</label>
+            <textarea class="form-textarea" id="fmessage" placeholder="Describe your project, location, and any specific requirements..."></textarea>
+          </div>
+          <button class="form-submit" onclick="submitForm()">⚡ Send Message &amp; Get Free Quote</button>
+        </div>
+        <div class="form-success" id="formSuccess">
+          <div class="form-success-icon">✅</div>
+          <h3 style="font-family:'Rajdhani',sans-serif; font-size:1.4rem; margin-bottom:0.5rem;">Message Sent!</h3>
+          <p class="form-success-text">Thank you for reaching out! Mujeeb will contact you within a few hours to discuss your project.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand-name">⚡ M. Mujeeb Ur Rehman</div>
+      <p class="footer-brand-desc" style="margin-top:0.5rem;">Professional Electrical & Technical Services Expert. Serving residential and commercial clients with certified expertise in solar, CCTV, AC, and electrical systems.</p>
+      <div class="footer-social">
+        <a href="#" class="footer-social-link">📘</a>
+        <a href="#" class="footer-social-link">📸</a>
+        <a href="#" class="footer-social-link">💼</a>
+        <a href="#" class="footer-social-link">▶️</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul class="footer-links">
+        <li><a href="#services">Electrical Wiring</a></li>
+        <li><a href="#services">Solar Installation</a></li>
+        <li><a href="#services">CCTV Systems</a></li>
+        <li><a href="#services">Air Conditioning</a></li>
+        <li><a href="#services">Inverter Systems</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul class="footer-links">
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul class="footer-links">
+        <li><a href="tel:+923000000000">📞 +92 300 000 0000</a></li>
+        <li><a href="mailto:mujeeb.rehman@email.com">✉️ Email Me</a></li>
+        <li><a href="https://wa.me/92300000000">💬 WhatsApp</a></li>
+        <li><a href="#contact">📍 Pakistan</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2024 <span class="footer-accent">Muhammad Mujeeb Ur Rehman</span>. All Rights Reserved.</p>
+    <p class="footer-copy">Built for <span class="footer-accent">Professional Excellence</span> ⚡</p>
+  </div>
+</footer>
+
+<!-- Scroll to top -->
+<button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  // Theme Toggle
+  const themeBtn = document.getElementById('themeToggle');
+  let isDark = true;
+  themeBtn.addEventListener('click', () => {
+    isDark = !isDark;
+    document.body.classList.toggle('light-mode', !isDark);
+    themeBtn.textContent = isDark ? '🌙 Dark' : '☀️ Light';
+  });
+
+  // Hamburger menu
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  hamburger.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+  function closeMobile() { mobileMenu.classList.remove('open'); }
+
+  // Scroll animations
+  const fadeEls = document.querySelectorAll('.fade-up, .fade-left, .fade-right');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  fadeEls.forEach(el => observer.observe(el));
+
+  // Scroll to top visibility
+  const scrollTopBtn = document.getElementById('scrollTop');
+  window.addEventListener('scroll', () => {
+    scrollTopBtn.classList.toggle('visible', window.scrollY > 400);
+  });
+
+  // Form submission
+  function submitForm() {
+    const name = document.getElementById('fname').value;
+    const phone = document.getElementById('fphone').value;
+    const service = document.getElementById('fservice').value;
+    const message = document.getElementById('fmessage').value;
+    if (!name || !phone || !service || !message) {
+      alert('Please fill in all required fields.');
+      return;
+    }
+    document.getElementById('contactForm').style.display = 'none';
+    document.getElementById('formSuccess').classList.add('show');
+  }
+
+  // Smooth nav highlight
+  const sections = document.querySelectorAll('section[id]');
+  window.addEventListener('scroll', () => {
+    let pos = window.scrollY + 100;
+    sections.forEach(sec => {
+      if (pos >= sec.offsetTop && pos < sec.offsetTop + sec.offsetHeight) {
+        document.querySelectorAll('.nav-links a').forEach(a => {
+          a.style.color = a.getAttribute('href') === '#' + sec.id ? 'var(--primary)' : '';
+        });
+      }
+    });
+  });
+
+  // Counter animation
+  function animateCounters() {
+    document.querySelectorAll('.exp-stat-num').forEach(el => {
+      const text = el.textContent;
+      const match = text.match(/(\d+)/);
+      if (!match) return;
+      const target = parseInt(match[1]);
+      const suffix = text.replace(/\d+/, '');
+      let current = 0;
+      const step = Math.ceil(target / 50);
+      const timer = setInterval(() => {
+        current = Math.min(current + step, target);
+        el.innerHTML = current + '<span class="exp-stat-suffix">' + suffix.trim().replace(/[0-9]/g, '') + '</span>';
+        if (current >= target) clearInterval(timer);
+      }, 30);
+    });
+  }
+  const expSection = document.getElementById('experience');
+  let countersRun = false;
+  const counterObs = new IntersectionObserver(entries => {
+    if (entries[0].isIntersecting && !countersRun) {
+      countersRun = true;
+      animateCounters();
+    }
+  }, { threshold: 0.3 });
+  counterObs.observe(expSection);
+</script>
+</body>
+</html>
